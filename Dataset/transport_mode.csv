@@ -1,0 +1,5 @@
+Mode_Of_Transport,Transport_Emission_Factor
+TRUCK-FTL,0.15
+Ocean,0.02
+Rail,0.03
+TRUCK-LTL,0.18
